@@ -2,6 +2,7 @@
   * 以這個 GitHub 上的 index.js 來改寫串接 Azure STT API : https://github.com/healzer/DiscordEarsBot
     * 請閱讀 README.md 來參照作者的流程
     * 把Google API (or Wits AI) 的部份改為 Azure STT API
+    * DiscordBot on Heroku : https://dev.to/codr/discord-ears-bot-on-heroku-4606
   * 寫DiscordBot教學 : https://forum.gamer.com.tw/C.php?bsn=60076&snA=5216229
 
 
